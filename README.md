@@ -1,4 +1,4 @@
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/tanle-mtr/winbox)](https://github.com/tanle-mtr/winbox/releases)
 [![GitHub stars](https://img.shields.io/github/stars/tanle-mtr/winbox?style=social)](https://github.com/tanle-mtr/winbox/stargazers)
 # WinBox - Windows 系统工具箱
